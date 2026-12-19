@@ -18,7 +18,10 @@ description: Write and implement storyboard-driven top-down pixel story scenes w
 - Autoplay advances after dialogue and a readable pause.
 - Click/tap advances immediately without breaking movement or sound cues.
 - Provide pause/resume when horror or timing beats could be skipped accidentally.
-- Subtitles use high-contrast text on a translucent dark panel.
+- Default presentation is Undertale-inspired: the pixel scene and dialogue
+  box are separate stacked areas and must never overlap. Use a black dialogue
+  box with a thick white border, monospace typewriter text, and an asterisk
+  prefix for narration/dialogue lines.
 
 ## Pacing
 
