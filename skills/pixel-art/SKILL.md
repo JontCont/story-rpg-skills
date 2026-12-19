@@ -26,3 +26,10 @@ description: Create original code-drawn pixel characters and tilesets with a fix
 - Preserve the approved silhouette: hair, clothing, prop, and posture.
 - Add a subtle rim light when dark clothing sits on a dark background.
 - Generate a sample sheet on the intended background before full production.
+
+## Horror interiors
+
+For old-building horror, reference the atmosphere of Ib and The Witch's House:
+muted wallpaper, wood floors, framed pictures, sparse furniture, cracks,
+weak practical lights, and darkness that hides the end of a room. Keep assets
+original; reference mood and layout, never copy sprites, maps, or music.
