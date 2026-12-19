@@ -2,6 +2,8 @@
 
 [繁體中文](#繁體中文) | [English](#english)
 
+[![Security](https://github.com/JontCont/story-rpg-skills/actions/workflows/security.yml/badge.svg)](https://github.com/JontCont/story-rpg-skills/actions/workflows/security.yml)
+
 ## 繁體中文
 
 給俯視像素「故事場景 RPG」使用的可重用製作 skills。
@@ -26,6 +28,8 @@
 ### 公開 repo 規則
 
 這個 repo 是公開的。不要 commit secret、token、password、私人連結、個人資料、私人社群資訊或本機路徑。範例請用 `YOUR_DISCORD_CLIENT_ID` 這類 placeholder，真正的值放在環境變數或 secret manager。
+
+CI 會在每次 push 與 pull request 執行 `tools/security_scan.py`，掃描 secret、私人連結、email、本機路徑與長 ID；掃到就讓檢查失敗。
 
 ---
 
@@ -65,3 +69,5 @@ Everything here is public. Never commit secrets, tokens, passwords, private
 links, personal data, private community details, or local machine paths.
 Use placeholders such as `YOUR_DISCORD_CLIENT_ID` and keep real values in
 environment variables or a secret manager.
+
+CI runs `tools/security_scan.py` on every push and pull request to scan for secrets, private links, email addresses, local paths, and long numeric IDs; any finding fails the check.
